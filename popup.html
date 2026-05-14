@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+
+  <style>
+    body {
+      width: 240px;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    h3 {
+      margin-top: 0;
+      margin-bottom: 15px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      box-sizing: border-box;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      background: #2563eb;
+      color: white;
+    }
+
+    button.stop {
+      background: #dc2626;
+    }
+
+    #countdown {
+      margin-top: 15px;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .refreshing {
+      animation: spin 1s linear infinite;
+      display: inline-block;
+    }
+
+    @keyframes spin {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h3>Auto Refresh</h3>
+
+  <input
+    type="number"
+    id="minutes"
+    min="1"
+    placeholder="Enter minutes"
+  />
+
+  <button id="toggleBtn">
+    Start Refresh
+  </button>
+
+  <div id="countdown">
+    --
+  </div>
+
+  <script src="popup.js"></script>
+
+</body>
+</html>
